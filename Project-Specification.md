@@ -3,7 +3,6 @@ I have a german shepherd named Bear and he is very reactive. I wanted to make a 
 
 
 # 2. Requirements
-This application should have the ability to play sounds whenever the user wants.
 
 ## 2.1 Functional Requirements
 
